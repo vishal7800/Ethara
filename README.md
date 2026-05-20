@@ -1,6 +1,6 @@
-# Align – Team Task & Workflow Management System
+# Ethara – Team Task & Workflow Management System
 
-🚀 **Live Demo:** https://ethara-ten.vercel.app/login
+🚀 **Live Demo:** https://ethara-ten.vercel.app/
 
 ---
 
